@@ -75,8 +75,8 @@
   "resolutions": {
     "basic-ftp": "6.2.1",
     "dompurify": "3.4.17",
-    "glob@npm:^10.4.1": "14.0.4",
-    "glob@npm:^13.0.6": "14.0.4",
+    "glob@npm:^10.4.1": "14.0.6",
+    "glob@npm:^13.0.6": "14.0.6",
     "i18next@npm:^19.1.0": "26.7.2",
     "js-cookie": "3.0.7",
     "minimatch@npm:^10.2.2": "11.0.5",
