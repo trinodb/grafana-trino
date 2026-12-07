@@ -900,16 +900,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:~1.2.2":
-  version: 1.2.2
-  resolution: "@es-joy/jsdoccomment@npm:1.2.2"
+"@es-joy/jsdoccomment@npm:~1.2.4":
+  version: 1.2.4
+  resolution: "@es-joy/jsdoccomment@npm:1.2.4"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
     jsdoc-type-pratt-parser: "npm:~9.5.0"
-  checksum: 10c0/47ae80c26b20f8a13b6f36a24c894b683a67099bbea3cd28237f49c4e8c93c4c59c91602fc149849ec8b19637b9bebd0f9a0174b8d50447c404a430fddf0d524
+  checksum: 10c0/78a7cc882dd2f5609e2c4b584b2800d722059d9be56aba27fd9eb9e7d6dfdfc6537bfecbb777f736c35c243e52864d4b49f0fc0608e4a99bd5e7531b7cbe12cf
   languageName: node
   linkType: hard
 
@@ -1151,9 +1151,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@grafana/eslint-config@npm:^10.0.2":
-  version: 10.0.2
-  resolution: "@grafana/eslint-config@npm:10.0.2"
+"@grafana/eslint-config@npm:^10.0.3":
+  version: 10.0.3
+  resolution: "@grafana/eslint-config@npm:10.0.3"
   peerDependencies:
     "@stylistic/eslint-plugin": ">=5.0.0"
     "@typescript-eslint/eslint-plugin": ">=8.9.0"
@@ -1164,7 +1164,7 @@ __metadata:
     eslint-plugin-react: ">=7.37.0"
     eslint-plugin-react-hooks: ">=7.1.0"
     typescript: ">=5.5.0"
-  checksum: 10c0/d7f3ee096982714fbbf4eb8aa67f68c1c84ad90ba5f103cf51783027e7d1f4c7b1e3976313af4f6c31b144da78a3d30dfdfcb468c15ac3905aa013628366c469
+  checksum: 10c0/393f128ea2258889e607711a610ebed4b9ddc15c32bddab0b15b9164165eeacbf2a13b264d30a137eab1afcc2d30194339d5335c078c03ecd11755450083843c
   languageName: node
   linkType: hard
 
@@ -2319,14 +2319,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.65.1":
-  version: 1.65.1
-  resolution: "@playwright/test@npm:1.65.1"
+"@playwright/test@npm:^1.65.2":
+  version: 1.65.2
+  resolution: "@playwright/test@npm:1.65.2"
   dependencies:
-    playwright: "npm:1.65.1"
+    playwright: "npm:1.65.2"
   bin:
     playwright: cli.js
-  checksum: 10c0/f3c0c6ce1d426c84c2ee370e7b7a81fcd4a7a8eaa9d51a880ec853e98ce437482772a09c58c7fbb4444002b127068f076458bec99cecca60c3b51e9ba93e2cc6
+  checksum: 10c0/2f81480327d251b20bc25c5cf2893cc7811f8247fbfde1c72ab5c4ae8ac18a206131c125563ca84dbd6eb363f11ea6cf0e199740d62b776ceee66f2c93c01676
   languageName: node
   linkType: hard
 
@@ -5419,12 +5419,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:^65.5.7":
-  version: 65.5.7
-  resolution: "eslint-plugin-jsdoc@npm:65.5.7"
+"eslint-plugin-jsdoc@npm:^65.7.1":
+  version: 65.7.1
+  resolution: "eslint-plugin-jsdoc@npm:65.7.1"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.2"
+    "@es-joy/jsdoccomment": "npm:~1.2.4"
     "@es-joy/resolve.exports": "npm:1.2.0"
     "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
@@ -5445,7 +5445,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/8c3b23eac51dc8783d3e0d26744ae0b6b2822ca1da9bde901a3d6f9576a466425d9fcc5919d0e4e359637186e9d40598f31c9f699ed1c142e7b8c7db89d37046
+  checksum: 10c0/0ca7fff65dc5d99e9f80ec1aac7025bb7b6860ca2d8fc0d1e276828e77d27e436be2ce130a130a15241ae93d119a47a18429f6b7c126ee567e0a947204d6be79
   languageName: node
   linkType: hard
 
@@ -5870,9 +5870,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fork-ts-checker-webpack-plugin@npm:^9.2.0":
-  version: 9.2.0
-  resolution: "fork-ts-checker-webpack-plugin@npm:9.2.0"
+"fork-ts-checker-webpack-plugin@npm:^9.2.3":
+  version: 9.2.3
+  resolution: "fork-ts-checker-webpack-plugin@npm:9.2.3"
   dependencies:
     "@babel/code-frame": "npm:^7.29.7"
     chalk: "npm:^4.1.2"
@@ -5889,7 +5889,7 @@ __metadata:
   peerDependencies:
     typescript: ">3.6.0"
     webpack: ^5.11.0
-  checksum: 10c0/2a936a8e4887f7463171cc4854a633aca4b0ec0c2493600c5fb1d8f070dd49add4adef99dd0af6ccc4c4d3bf2537400987ad34769da7a0c67c08d6640c668096
+  checksum: 10c0/e9b0100934817779a40ed0e88c3e8a2ca40fb550d0866be108eeb352493196d558d904b9c6a655d22c4267086e2831dc7bf28347a6d84a3cf174bfabbc32d117
   languageName: node
   linkType: hard
 
@@ -6069,7 +6069,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:14.0.6, glob@npm:^14.0.6":
+"glob@npm:14.0.6":
   version: 14.0.6
   resolution: "glob@npm:14.0.6"
   dependencies:
@@ -6077,6 +6077,17 @@ __metadata:
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
   checksum: 10c0/5b8621a6a363abc630de0a542f0f8d0a919a0a5e154626b5fdf1e97425e8709783b0b27cc1eb9d65a5ce097db84e904fe50f8f1dc8c0579c49583c0ac30f8ac7
+  languageName: node
+  linkType: hard
+
+"glob@npm:^14.0.7":
+  version: 14.0.7
+  resolution: "glob@npm:14.0.7"
+  dependencies:
+    minimatch: "npm:^11.0.5"
+    minipass: "npm:^7.1.3"
+    path-scurry: "npm:^3.0.0"
+  checksum: 10c0/fc95b248627a46b1f142a82f1b95c23a3b38be60ffe788a8c08aa6b34edb730660b023df50e759d932a99970a70fe6546beb2ebd603e1d4daf2cfe36887474e9
   languageName: node
   linkType: hard
 
@@ -8427,23 +8438,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.65.1":
-  version: 1.65.1
-  resolution: "playwright-core@npm:1.65.1"
+"playwright-core@npm:1.65.2":
+  version: 1.65.2
+  resolution: "playwright-core@npm:1.65.2"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/4406d4f8eff668a93aaada8382d25fcce8da5f679e9f31311888178d631ed0270eb40c0288129e41e15709c957a31932cac9753fdb332547a19bc3541d317e44
+  checksum: 10c0/046623f10fcc617d85c363e0d5279bac2dba6929fe168c9ef468ca9a19acded9bb9dcb3281750820446ca2c247d89bcb224e2e6fc522187079d177e0ecf94fef
   languageName: node
   linkType: hard
 
-"playwright@npm:1.65.1":
-  version: 1.65.1
-  resolution: "playwright@npm:1.65.1"
+"playwright@npm:1.65.2":
+  version: 1.65.2
+  resolution: "playwright@npm:1.65.2"
   dependencies:
-    playwright-core: "npm:1.65.1"
+    playwright-core: "npm:1.65.2"
   bin:
     playwright: cli.js
-  checksum: 10c0/30ce029c9fb2a6e88cf81b150b978fd60edb59b8af5a6460f5576f0fe6e2bb739454109f0ce4904eac63cb2cf10390518d7d71d335fd695b5897734a5af7250d
+  checksum: 10c0/ba310775eafdc811a7c9c86c30eb058b3b062d6748618ebcef195d84ceb74dd7e4816f7162b7b61a06467d185f8d3ee144895fc9f28e30104c671d0b996954f4
   languageName: node
   linkType: hard
 
@@ -8549,12 +8560,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:^3.10.2":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
   languageName: node
   linkType: hard
 
@@ -10350,7 +10361,7 @@ __metadata:
     "@emotion/css": "npm:11.13.5"
     "@grafana/async-query-data": "npm:0.4.3"
     "@grafana/data": "npm:13.3.2"
-    "@grafana/eslint-config": "npm:^10.0.2"
+    "@grafana/eslint-config": "npm:^10.0.3"
     "@grafana/i18n": "npm:13.3.2"
     "@grafana/plugin-e2e": "npm:^4.1.1"
     "@grafana/runtime": "npm:13.3.2"
@@ -10358,7 +10369,7 @@ __metadata:
     "@grafana/sign-plugin": "npm:^4.0.0"
     "@grafana/tsconfig": "npm:^2.2.0"
     "@grafana/ui": "npm:13.3.2"
-    "@playwright/test": "npm:^1.65.1"
+    "@playwright/test": "npm:^1.65.2"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@swc/core": "npm:^1.16.22"
     "@swc/helpers": "npm:^0.5.24"
@@ -10378,18 +10389,18 @@ __metadata:
     diagnostics-webpack-plugin: "npm:^1.1.4"
     eslint: "npm:^9.39.5"
     eslint-config-prettier: "npm:^10.1.9"
-    eslint-plugin-jsdoc: "npm:^65.5.7"
+    eslint-plugin-jsdoc: "npm:^65.7.1"
     eslint-plugin-react: "npm:^7.37.5"
     eslint-plugin-react-hooks: "npm:^7.1.1"
-    fork-ts-checker-webpack-plugin: "npm:^9.2.0"
-    glob: "npm:^14.0.6"
+    fork-ts-checker-webpack-plugin: "npm:^9.2.3"
+    glob: "npm:^14.0.7"
     identity-obj-proxy: "npm:^3.0.0"
     imports-loader: "npm:^5.0.0"
     intersection-observer: "npm:^0.12.2"
     jest: "npm:^30.5.2"
     jest-canvas-mock: "npm:^2.5.8"
     jest-environment-jsdom: "npm:^30.5.2"
-    prettier: "npm:^3.10.1"
+    prettier: "npm:^3.10.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     replace-in-file-webpack-plugin: "npm:^1.0.6"
