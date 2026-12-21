@@ -11,7 +11,7 @@ on:
 jobs:
   vulnerability-scan:
     name: Scan dependencies for known vulnerabilities
-    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.7.1
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.8.0
     with:
       # The config lives outside the root, where the plugin validator warns
       # that it ignores it; its suppressions only apply to this scan.
